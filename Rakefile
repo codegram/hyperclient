@@ -13,7 +13,7 @@ Bundler::GemHelper.install_tasks
   task(name) { abort "#{name} is disabled; releases run through GitHub Actions, see RELEASING.md" }
 end
 
-# The release tasks are only installed with BUNDLE_GEMFILE=gemfiles/release.gemfile.
+# The release tasks are only installed with BUNDLE_GEMFILE=gemfiles/release/Gemfile.
 if Gem.loaded_specs.key?('ruby-gem-release')
   require 'ruby-gem-release/workflow/ruby_gem'
   require 'ruby-gem-release/changelog'
