@@ -3,6 +3,9 @@
 ### 2.2.1 (Next)
 
 * [#343](https://github.com/codegram/hyperclient/pull/343): Updated commonmarker to 3.0 in the release bundle - [@dblock](https://github.com/dblock).
+* [#344](https://github.com/codegram/hyperclient/pull/344): Pinned GitHub Actions to commit SHAs, and had Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#344](https://github.com/codegram/hyperclient/pull/344): Updated danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#344](https://github.com/codegram/hyperclient/pull/344): Upgraded ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.2.0 (2026/11/22)
