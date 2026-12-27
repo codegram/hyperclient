@@ -35,7 +35,7 @@ end
 if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new('3.1')
   group :danger do
     gem 'danger', '~> 9.5'
-    gem 'danger-changelog', '~> 0.10.0'
+    gem 'danger-changelog', '~> 1.0.0'
     gem 'danger-pr-comment', '~> 0.4'
     gem 'danger-toc', '~> 0.3.0'
   end
